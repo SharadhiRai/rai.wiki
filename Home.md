@@ -18,7 +18,8 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 6. LED's
 7. Storage box
 8. Control circuit
- 
+
+
 
 
 
